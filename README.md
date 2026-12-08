@@ -1,2 +1,2 @@
 # my-fork-project
-This reposetory is created for practicing GitHub workflows wsuch as forking a project, making changes, and creatiing pull requests. It will be used onlx for learning purposes.
+This repository is created for practicing GitHub workflows such as forking a project, making changes, and creating pull requests. It will be used only for learning purposes.
